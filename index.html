@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCENT SELECTOR — Парфюмерия будущего</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#x2721;</text></svg>">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="nav">
+    <div class="nav-logo">SCENT<span>⟡</span>SELECTOR</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Главная</a></li>
+      <li><a href="#quiz">Тест</a></li>
+      <li><a href="#moodboard">Мудборд</a></li>
+
+      <li><a href="#similar">Похожие</a></li>
+      <li><a href="#subscription">Подписка</a></li>
+      <li><a href="#timeline">История</a></li>
+      <li><a href="#pricing">Цены</a></li>
+      <li><a href="#gamification">Квест</a></li>
+      <li><a href="#blog">Блог</a></li>
+    </ul>
+    <button class="nav-burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-bg-shape"></div>
+      <div class="hero-bg-shape"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="section-label" style="margin-bottom:16px">⟡ Парфюмерия будущего</p>
+        <h1>
+          Искусство<br>
+          <span>выбирать</span>
+          свой аромат
+        </h1>
+        <p>Персонализированный подбор духов с помощью AI, ароматный мудборд с drag-and-drop и парфюмерный квест с наградами. Добро пожаловать в новую эру селективной парфюмерии.</p>
+        <button class="hero-cta" id="start-quiz">
+          Начать подбор ⟡
+        </button>
+      </div>
+      <div class="hero-image">
+        <div class="hero-image-placeholder"></div>
+      </div>
+    </div>
+    <div class="hero-scroll">Scroll</div>
+  </section>
+
+  <!-- ========== QUIZ ========== -->
+  <section class="section" id="quiz">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">⟡ Шаг 1</span>
+        <h2 class="section-title">Персональный<br><span>подбор аромата</span></h2>
+        <p class="section-desc">Ответьте на 4 вопроса о ваших предпочтениях, и наш алгоритм подберет 5–10 идеальных духов с описаниями и оценками.</p>
+      </div>
+      <div class="quiz-container fade-in" id="quiz-content">
+        <!-- Quiz rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MOODBOARD ========== -->
+  <section class="section" id="moodboard">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">⟡ Шаг 2</span>
+        <h2 class="section-title">Ароматный<br><span>мудборд</span></h2>
+        <p class="section-desc">Перетаскивайте ноты на доску и смотрите, какие духи соответствуют вашей комбинации. Визуальное конструирование аромата.</p>
+      </div>
+      <div class="moodboard-container">
+        <div class="fade-in">
+          <p style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.15em;color:var(--light-gray);margin-bottom:16px">⟡ Доступные ноты</p>
+          <div class="moodboard-notes"></div>
+        </div>
+        <div class="fade-in">
+          <p style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.15em;color:var(--light-gray);margin-bottom:16px">⟡ Ваша доска</p>
+          <div class="moodboard-canvas">
+            <h4>⟡ Перетащите ноты сюда</h4>
+          </div>
+        </div>
+        <div class="moodboard-result"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SIMILAR ========== -->
+  <section class="section" id="similar">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">⟡ Шаг 3</span>
+        <h2 class="section-title">Похожие<br><span>ароматы</span></h2>
+        <p class="section-desc">Введите название бренда или аромата — алгоритм сравнит профили нот и предложит альтернативы, включая нишевые варианты.</p>
+      </div>
+      <div class="similar-input fade-in">
+        <input type="text" placeholder="Поиск аромата или бренда…" value="Noir">
+        <button>Найти ⟡</button>
+      </div>
+      <div class="similar-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SUBSCRIPTION ========== -->
+  <section class="section" id="subscription">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">⟡ Шаг 4</span>
+        <h2 class="section-title">Ароматный<br><span>короб</span></h2>
+        <p class="section-desc">Соберите коробку пробников на месяц с автоматической доставкой. Выберите тематику и получайте новые открытия каждый месяц.</p>
+      </div>
+      <div class="subscription-grid">
+        <div class="subscription-plan fade-in">
+          <h4>Discovery</h4>
+          <p style="font-size:0.85rem;color:var(--light-gray)">3 пробника в месяц</p>
+          <div class="price">4 900 ₽ <span>/мес</span></div>
+          <div class="theme-select">
+            <button class="theme-option active">Романтика</button>
+            <button class="theme-option">Спорт</button>
+            <button class="theme-option">Вечеринки</button>
+          </div>
+          <ul class="features">
+            <li>3 нишевых пробника 5мл</li>
+            <li>Описание и ноты каждого</li>
+            <li>Скидка 10% на полные флаконы</li>
+            <li>Бесплатная доставка</li>
+          </ul>
+          <button class="subscribe-btn">Оформить подписку</button>
+        </div>
+
+        <div class="subscription-plan featured fade-in">
+          <h4>Premium</h4>
+          <p style="font-size:0.85rem;color:var(--light-gray)">5 пробников + эксклюзивы</p>
+          <div class="price">8 900 ₽ <span>/мес</span></div>
+          <div class="theme-select">
+            <button class="theme-option">Романтика</button>
+            <button class="theme-option active">Спорт</button>
+            <button class="theme-option">Вечеринки</button>
+          </div>
+          <ul class="features">
+            <li>5 премиальных пробников 5мл</li>
+            <li>Эксклюзивные лимитированные серии</li>
+            <li>Скидка 20% на полные флаконы</li>
+            <li>Приоритетная доставка</li>
+            <li>Доступ к закрытым распродажам</li>
+          </ul>
+          <button class="subscribe-btn">Оформить подписку</button>
+        </div>
+
+        <div class="subscription-plan fade-in">
+          <h4>Collector</h4>
+          <p style="font-size:0.85rem;color:var(--light-gray)">10 пробников + мерч</p>
+          <div class="price">14 900 ₽ <span>/мес</span></div>
+          <div class="theme-select">
+            <button class="theme-option">Романтика</button>
+            <button class="theme-option">Спорт</button>
+            <button class="theme-option active">Вечеринки</button>
+          </div>
+          <ul class="features">
+            <li>10 пробников 5мл</li>
+            <li>Эксклюзивный мерч каждый месяц</li>
+            <li>Скидка 30% на полные флаконы</li>
+            <li>VIP-доставка за 1 день</li>
+            <li>Закрытые мероприятия и дегустации</li>
+            <li>Личный парфюмерный консьерж</li>
+          </ul>
+          <button class="subscribe-btn">Оформить подписку</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TIMELINE ========== -->
+  <section class="section" id="timeline">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">⟡ История</span>
+        <h2 class="section-title">История<br><span>ароматов</span></h2>
+        <p class="section-desc">Интерактивная временная шкала эволюции парфюмерии — от первых композиций до современных ребрендов.</p>
+      </div>
+      <div class="timeline">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICE COMPARISON ========== -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">⟡ Прайс</span>
+        <h2 class="section-title">Сравнение<br><span>цен</span></h2>
+        <p class="section-desc">Цены в рублях, ссылки на официальные магазины и предложения на вторичном рынке в России.</p>
+      </div>
+      <div class="comparison-filters fade-in">
+        <input type="text" id="filter-search" placeholder="Поиск по названию или бренду…">
+      </div>
+      <div class="fade-in" style="overflow-x:auto">
+        <table class="comparison-table" id="comparison-table">
+          <thead>
+            <tr>
+              <th>Аромат</th>
+              <th>Объем</th>
+              <th>Цена в РФ</th>
+              <th>Магазин</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Rendered by JS -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GAMIFICATION ========== -->
+  <section class="section" id="gamification">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">⟡ Игра</span>
+        <h2 class="section-title">Парфюмерный<br><span>квест</span></h2>
+        <p class="section-desc">Собирайте баллы за прохождение тестов, отзывы и рекомендации друзьям. Обменивайте на скидки и эксклюзивные пробники.</p>
+      </div>
+      <div class="gamification-dashboard">
+        <div class="gamification-stats fade-in">
+          <div class="gamification-stat">
+            <div class="number">1,247</div>
+            <div class="label">Баллов</div>
+          </div>
+          <div class="gamification-stat">
+            <div class="number">12</div>
+            <div class="label">Уровень</div>
+          </div>
+          <div class="gamification-stat">
+            <div class="number">8</div>
+            <div class="label">Квестов пройдено</div>
+          </div>
+          <div class="gamification-stat">
+            <div class="number">34</div>
+            <div class="label">Дней в топе</div>
+          </div>
+        </div>
+        <div class="gamification-quests fade-in">
+          <h4>Активные квесты</h4>
+          <div class="quest-item">
+            <div class="quest-icon">📝</div>
+            <div class="quest-info">
+              <h5>Пройдите тест подбора</h5>
+              <p>Ответьте на 4 вопроса</p>
+            </div>
+            <div class="quest-progress"><div class="quest-progress-fill" data-progress="100"></div></div>
+            <div class="quest-reward" style="opacity:0.5">+50 баллов</div>
+          </div>
+          <div class="quest-item">
+            <div class="quest-icon">✍️</div>
+            <div class="quest-info">
+              <h5>Оставьте отзыв</h5>
+              <p>Напишите рецензию на аромат</p>
+            </div>
+            <div class="quest-progress"><div class="quest-progress-fill" data-progress="30"></div></div>
+            <div class="quest-reward">+30 баллов</div>
+          </div>
+          <div class="quest-item">
+            <div class="quest-icon">👥</div>
+            <div class="quest-info">
+              <h5>Пригласите друга</h5>
+              <p>Друг должен пройти тест</p>
+            </div>
+            <div class="quest-progress"><div class="quest-progress-fill" data-progress="0"></div></div>
+            <div class="quest-reward">+100 баллов</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOG ========== -->
+  <section class="section" id="blog">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">⟡ Блог</span>
+        <h2 class="section-title">Экспертные<br><span>статьи</span></h2>
+        <p class="section-desc">Тренды парфюмерии, советы по хранению, сочетанию ароматов и выбору для разных случаев.</p>
+      </div>
+      <div class="blog-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>SCENT<span>⟡</span>SELECTOR</h3>
+          <p>Первый в мире AI-парфюмерный бутик с персонализированным подбором, ароматным мудбордом и парфюмерным квестом. Миссия — сделать выбор аромата осознанным и увлекательным.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Навигация</h5>
+          <ul>
+            <li><a href="#hero">Главная</a></li>
+            <li><a href="#quiz">Тест подбора</a></li>
+            <li><a href="#moodboard">Мудборд</a></li>
+            <li><a href="#similar">Похожие ароматы</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Сервисы</h5>
+          <ul>
+            <li><a href="#subscription">Подписка</a></li>
+            <li><a href="#pricing">Сравнение цен</a></li>
+            <li><a href="#gamification">Парфюмерный квест</a></li>
+            <li><a href="#blog">Блог</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Контакты</h5>
+          <ul>
+            <li><a href="mailto:hello@scentselector.com">hello@scentselector.com</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Telegram</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SCENT SELECTOR. All rights reserved.</span>
+        <span>Design inspired by Balenciaga · Minimalist Luxury</span>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Telegram">✈️</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

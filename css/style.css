@@ -196,6 +196,12 @@ img { max-width: 100%; height: auto; display: block; }
   text-align: center;
 }
 
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 .hero-text h1 {
   font-family: var(--font-serif);
   font-size: clamp(3rem, 6vw, 6rem);
@@ -268,9 +274,8 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 @media (max-width: 768px) {
-  .hero-content { grid-template-columns: 1fr; gap: 40px; }
+  .hero-content { flex-direction: column; }
   .hero-text h1 { font-size: 2.5rem; }
-  .hero-image { display: none; }
 }
 
 /* ========== SECTION COMMON ========== */
